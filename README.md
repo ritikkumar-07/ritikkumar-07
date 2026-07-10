@@ -91,7 +91,7 @@ A high-security monolithic CLI banking module engineered to intercept high-volum
 - CSS
 - JavaScript
 
-*   *Live Prototype:* 🌐 [View Web Portal]([https://rudro-pro.github.io/FOR-YOUR-LOVE/](https://hritikkrgupta7746-ui.github.io/proposal-webpage/))
+*   *Live Prototype:* 🌐 [View Web Portal](https://hritikkrgupta7746-ui.github.io/proposal-webpage/)
 
 ---
 
