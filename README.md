@@ -91,7 +91,7 @@ A high-security monolithic CLI banking module engineered to intercept high-volum
 - CSS
 - JavaScript
 
-*   *Live Prototype:* 🌐 [View Web Portal](https://hritikkrgupta7746-ui.github.io/proposal-webpage/)
+*   *Live Prototype:* 🌐 [View Web Portal](https://ritikkumar-07.github.io/proposal-webpage/)
 
 ---
 
