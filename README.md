@@ -4,11 +4,11 @@
 
 > *"Software is not just about writing code—it's about building solutions that create real impact."*
 
-I am a 2nd-year B.Tech Computer Science student and a proactive system architect dedicated to bridging the gap between foundational code and real-world impact. Specializing in backend logic, scalable API infrastructure, embedded systems, and full-stack web development, I focus on translating raw programming concepts into fully functional ecosystems.
+I am a 2nd-year B.Tech Computer Science student passionate about designing software that solves practical problems. My interests lie in Full-Stack Web Development, Android Development, and Backend Engineering, where I enjoy transforming ideas into scalable and user-friendly applications.
 
-From engineering memory-safe console databases with custom access controls to building hardware-integrated IoT platforms, I thrive on tackling complex problems. Whether I am optimizing server-side execution, routing live telemetry, or soldering sensor arrays, my goal is always the same: writing efficient, scalable code that solves actual problems.
+I believe that the best way to learn is by building real-world projects. Whether it's creating secure backend systems, developing modern web interfaces, or exploring mobile development, I continuously challenge myself to improve my technical skills and software engineering mindset.
 
----
+Currently exploring modern web technologies, Android development, system design fundamentals, and advanced problem-solving through Data Structures & Algorithms.
 
 ### ⚡ Engineering Focus
 
