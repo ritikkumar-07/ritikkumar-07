@@ -4,7 +4,7 @@
 
 > *"Software is not just about writing code—it's about building solutions that create real impact."*
 
-I am a 2nd-year B.Tech Computer Science student passionate about designing software that solves practical problems. My interests lie in Full-Stack Web Development, Android Development, and Backend Engineering, where I enjoy transforming ideas into scalable and user-friendly applications.
+I am a 2nd-year B.Tech Computer Science student passionate about designing software that solves practical problems. My interests lie in Full-Stack Web Development, Android Development, and Backend Engineering, where I enjoy transforming ideas into scalable and user-friendly applications..
 
 I believe that the best way to learn is by building real-world projects. Whether it's creating secure backend systems, developing modern web interfaces, or exploring mobile development, I continuously challenge myself to improve my technical skills and software engineering mindset.
 
