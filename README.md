@@ -128,31 +128,20 @@ From engineering memory-safe banking systems in C to building AI-powered healthc
 
 ---
 
-### 📊 GitHub Analytics & Contributions
+----
 
+## Github Stats  
 <div align="center">
-  <!-- GitHub Streak Stats (Chirag Style) -->
-  <img src="https://streak-stats.demolab.com?user=ritikkumar-07&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=ritikkumar-07&show_icons=true&border_radius=10&size_weight=0.5&count_weight=0.5&theme=react" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ritikkumar-07&theme=react" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ritikkumar-07&theme=react" alt="Stats" /> 
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ritikkumar-07&theme=react" alt="Top Languages by Commit" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ritikkumar-07&theme=react&utcOffset=5.5" alt="Commits (IST)" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ritikkumar-07&theme=react" alt="Top Languages by Repo" />
 </div>
 
-<br/>
+<br />
 
 <div align="center">
-  <!-- GitHub Stats & Top Languages Cards -->
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=ritikkumar-07&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F97316" alt="Ritik's GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ritikkumar-07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <!-- Activity Graph (Chirag Style) -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ritikkumar-07&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F97316&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
-</div>
-
-<br/>
-
-<!-- Bottom Footer Wave -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ea580c,50:0f172a,100:1e3a8a&height=100&section=footer" width="100%" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 </div>
