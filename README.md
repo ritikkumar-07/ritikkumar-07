@@ -88,40 +88,25 @@ From engineering memory-safe banking systems in C to building AI-powered healthc
 
 ---
 
-### 🏆 Featured Projects & Architecture
+### 🚀 Featured Projects
 
-#### 🩺 [ECHOAID — AI-Powered Healthcare & Emergency Platform](https://github.com/ritikkumar-07/echoaid)
-*An AI-powered, voice-first healthcare and emergency response web platform built during a hackathon[cite: 5].*
-* **Key Features:** Multilingual symptom guidance, real-time first-aid support, and nearby hospital/emergency assistance[cite: 5].
-* **Tech Stack:** `React` `Node.js` `Express` `LLM APIs` `JavaScript`
-
-#### 📊 [TalkingRabbit-AI — Enterprise Business Analytics System](https://github.com/ritikkumar-07/TalkingRabbit-AI)
-*An intelligent B2B data analytics platform that transforms raw spreadsheets into actionable business insights[cite: 6].*
-* **Key Features:** Direct `.xlsx` and `.csv` data ingestion, automated profit/loss trend visualization, and AI-powered conversational recommendations[cite: 6].
-* **Tech Stack:** `JavaScript` `Python` `MongoDB` `Data Visualization` `AI Integration`
-
-#### 📄 [Smart Resume Builder](https://github.com/ritikkumar-07/Resume)
-*A modern, responsive web application enabling users to create, customize, and export professional resumes effortlessly[cite: 5].*
-* **Key Features:** Live preview templates, clean typography formatting, and instant PDF export capabilities.
-* **Tech Stack:** `React` `JavaScript` `CSS3`
-
-#### 🏦 [Secure Banking Transaction System](https://github.com/ritikkumar-07/secure-banking-transaction-system)
-*A high-security monolithic CLI banking engine engineered in C to prevent financial fraud[cite: 6].*
-* **Key Features:** Role-Based Access Control (RBAC), automated fraud detection alerts on high-value transfers, transaction logging, and persistent File I/O storage[cite: 6].
-* **Tech Stack:** `C` `File Handling` `Data Structures` `Security Logic`
-
-#### 🎓 [ELC — Coaching Management System](https://github.com/ritikkumar-07/elc) & 🚀 [KHICHURI (HackNex 2)](https://github.com/ritikkumar-07/KHICHURI)
-* **ELC:** Full-featured coaching institute portal to manage student records, track academic performance, and analyze test results[cite: 5].
-* **KHICHURI:** Rapid-prototyped full-stack hackathon project built during **HackNex Season 2**[cite: 5].
-* **❤️ Live Web Demo:** [AI Greeting & Proposal Web Portal](https://ritikkumar-07.github.io/proposal-webpage/)
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **🩺 ECHOAID** | AI-powered, voice-first healthcare and emergency response web platform built during a hackathon, offering multilingual symptom guidance and first-aid support. | `React` `Node.js` `Express` `LLM APIs` | [Code](https://github.com/ritikkumar-07/echoaid) |
+| **📊 TalkingRabbit-AI** | Intelligent B2B enterprise analytics platform that ingests `.xlsx` & `.csv` files, visualizes profit/loss trends, and generates AI business insights. | `JavaScript` `Python` `MongoDB` `AI` | [Code](https://github.com/ritikkumar-07/TalkingRabbit-AI) |
+| **📄 Smart Resume Builder** | Modern, responsive web application enabling users to create, customize, and export professional resumes effortlessly with live preview. | `React` `JavaScript` `CSS3` | [Code](https://github.com/ritikkumar-07/Resume) |
+| **🏦 Secure Banking System** | High-security CLI banking engine built in C featuring Role-Based Access Control (RBAC), fraud detection alerts, and File I/O storage. | `C` `File Handling` `Data Structures` | [Code](https://github.com/ritikkumar-07/secure-banking-transaction-system) |
+| **🎓 ELC Portal** | Full-featured Coaching Management System to manage student records, track academic performance, and analyze test results. | `JavaScript` `Web Stack` | [Code](https://github.com/ritikkumar-07/elc) |
+| **🚀 KHICHURI (HackNex 2)** | Rapid-prototyped full-stack hackathon project engineered during **HackNex Season 2**. | `React` `Node.js` `JavaScript` | [Code](https://github.com/ritikkumar-07/KHICHURI) |
+| **❤️ AI Proposal Portal** | Personalized web application for generating AI-powered greetings, proposal messages, and interactive celebration pages. | `HTML5` `CSS3` `JavaScript` | [Live Demo](https://ritikkumar-07.github.io/proposal-webpage/) • [Code](https://github.com/ritikkumar-07/proposal-webpage) |
 
 ---
 
 ### 📜 Accolades & Milestones
 
-* 📈 **Academic Excellence:** Maintained a strong **8.89 CGPA** in the 1st Semester of B.Tech CSE.
-* 🚀 **Hackathon Builder:** Active competitor in multiple hackathons including **HackNex Season 2** and **Crazy Build Hackathon**[cite: 5].
-* 💻 **DSA & Open Source:** Actively solving algorithmic problems in [`Leetcode-Problem`](https://github.com/ritikkumar-07/Leetcode-Problem) and sharing C programming tutorials via `@_official_languageC07`[cite: 6].
+- 📈 **Academic Excellence:** Maintained a strong **8.89 CGPA** in the 1st Semester of B.Tech CSE.
+- 🚀 **Hackathon Builder:** Active competitor in multiple hackathons including **HackNex Season 2** and **Crazy Build Hackathon**.
+- 💻 **DSA & Open Source:** Actively solving algorithmic problems in [`Leetcode-Problem`](https://github.com/ritikkumar-07/Leetcode-Problem) and sharing C programming tutorials via [`@_official_languageC07`](https://instagram.com/_official_languageC07).
 
 ---
 
