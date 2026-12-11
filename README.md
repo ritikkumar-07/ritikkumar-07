@@ -1,6 +1,7 @@
-<!-- Top Header Banner (Rudro Style) -->
+<!-- Clean Header Without Background Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:0f172a,100:ea580c&height=200&section=header&text=RITIK%20KUMAR&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Android%20Developer%20%7C%20Problem%20Solver&descAlignY=60&descSize=18" width="100%" />
+  <h1>RITIK KUMAR</h1>
+  <h3>Full-Stack Developer | Android Developer | Problem Solver</h3>
 </div>
 
 <!-- Dynamic Typing Animation -->
@@ -12,7 +13,7 @@
 
 <br/>
 
-<!-- Social & Action Badges (Combined Rudro & Chirag Style) -->
+<!-- Social & Action Badges -->
 <div align="center">
   <a href="https://linkedin.com/in/ritik-kumar-b56580411" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -33,10 +34,6 @@
     <img src="https://img.shields.io/badge/RESUME_PDF-1E293B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" />
   </a>
 </div>
-
-<br/>
-
----
 
 ### 👨‍💻 About Me
 
